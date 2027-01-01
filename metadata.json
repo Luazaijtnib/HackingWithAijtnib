@@ -1,0 +1,6 @@
+{
+  "name": "HackingWithAijtnib",
+  "description": "Interactive Hinglish Ethical Hacking & Cybersecurity learning platform with 7 modules, Attack vs Defense simulator, Wireshark inspector, CTF challenges, Cyber Sandbox, and Case Files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
